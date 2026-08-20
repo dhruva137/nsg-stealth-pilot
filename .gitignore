@@ -1,1 +1,7 @@
-*.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.pkl
+
+# results/*.png are real outputs of the Class A experiments and are kept

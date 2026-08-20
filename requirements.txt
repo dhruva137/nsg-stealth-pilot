@@ -1,0 +1,17 @@
+# Class A (CPU-only) -- required to run everything in experiments/ and tests/
+numpy==2.4.4
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.15.2
+matplotlib==3.10.1
+
+# Notebook + test tooling -- required for build_notebooks.py and pytest
+nbformat==5.10.4
+pytest==8.3.5
+
+# Class B (Kaggle T4 / Colab notebook only) -- not needed for anything
+# under experiments/ or tests/; only notebooks/stealth_nsg_t4.ipynb uses these.
+torch==2.5.1
+transformers==4.47.0
+accelerate==1.2.1
+datasets==3.2.0
